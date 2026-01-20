@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/fiambala/static/css/main.16948ddc.css",
+    "main.js": "/fiambala/static/js/main.292e097f.js",
+    "static/js/453.ec196cc8.chunk.js": "/fiambala/static/js/453.ec196cc8.chunk.js",
+    "static/media/placeholder.jpg": "/fiambala/static/media/placeholder.dc263d4a85e1f175bcb3.jpg",
+    "static/media/logo.png": "/fiambala/static/media/logo.6fc6a787c4adfc15f55c.png",
+    "index.html": "/fiambala/index.html",
+    "main.16948ddc.css.map": "/fiambala/static/css/main.16948ddc.css.map",
+    "main.292e097f.js.map": "/fiambala/static/js/main.292e097f.js.map",
+    "453.ec196cc8.chunk.js.map": "/fiambala/static/js/453.ec196cc8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16948ddc.css",
+    "static/js/main.292e097f.js"
+  ]
+}
