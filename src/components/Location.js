@@ -1,7 +1,9 @@
 export default function Location() {
   return (
-    <section className="py-16 px-8">
-      <h3 className="text-3xl font-bold text-center mb-10">Ubicación</h3>
+    <section className="py-24 px-6">
+      <h3 className="text-2xl font-semibold text-center mb-10">
+        Ubicación
+      </h3>
       <div className="flex justify-center">
         <iframe
           title="Fiambalá, Catamarca"

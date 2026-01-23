@@ -19,6 +19,7 @@ export default function Navbar() {
 
   // Color dinámico para links desktop
   const desktopLinkColor = scrolled ? "text-black" : "text-white";
+  const mobileIconColor = scrolled ? "text-black" : "text-white";
 
   return (
     <nav
@@ -28,7 +29,9 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-20 relative">
         {/* Links izquierda */}
-        <div className={`hidden md:flex space-x-6 font-semibold ${desktopLinkColor}`}>
+        <div
+          className={`hidden md:flex space-x-6 font-semibold ${desktopLinkColor}`}
+        >
           {leftLinks.map((link) => (
             <a
               key={link}
@@ -50,7 +53,9 @@ export default function Navbar() {
         </div>
 
         {/* Links derecha */}
-        <div className={`hidden md:flex space-x-6 font-semibold ${desktopLinkColor}`}>
+        <div
+          className={`hidden md:flex space-x-6 font-semibold ${desktopLinkColor}`}
+        >
           {rightLinks.map((link) => (
             <a
               key={link}
@@ -69,7 +74,7 @@ export default function Navbar() {
             className="focus:outline-none"
           >
             <svg
-              className="w-8 h-8 text-white"
+              className={`w-8 h-8 transition-colors duration-300 ${mobileIconColor}`}
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
